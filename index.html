@@ -3,17 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ankan Sadhu is an undergraduate student in Computer Science and Engineering at Government College of Engineering and Ceramic Technology, Kolkata, India. His research interests include algorithms and complexity, discrete mathematics, quantum information theory, and LLM-assisted mathematical discovery.">
+  <meta name="description" content="Ankan Sadhu is an undergraduate interested in quantum information, quantum computing, and discrete mathematics. Browse his publications, preprints, and manuscripts.">
   <meta name="author" content="Ankan Sadhu">
   <link rel="canonical" href="https://alphoenixx.github.io/">
-  <meta name="theme-color" content="#17365d">
+  <meta name="theme-color" content="#064391">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ankan Sadhu">
   <meta property="og:title" content="Ankan Sadhu">
-  <meta property="og:description" content="Ankan Sadhu is an undergraduate student in Computer Science and Engineering at Government College of Engineering and Ceramic Technology, Kolkata, India. His research interests include algorithms and complexity, discrete mathematics, quantum information theory, and LLM-assisted mathematical discovery.">
+  <meta property="og:description" content="Ankan Sadhu is an undergraduate interested in quantum information, quantum computing, and discrete mathematics. Browse his publications, preprints, and manuscripts.">
   <meta property="og:url" content="https://alphoenixx.github.io/">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
@@ -44,163 +43,521 @@
         "addressCountry": "IN"
       }
     },
+    "knowsAbout": [
+      "Quantum information", "Quantum computing", "Discrete mathematics",
+      "Algebraic combinatorics", "Computational combinatorics",
+      "Graph theory", "Discrete geometry", "Finite geometry"
+    ],
     "sameAs": [
+      "https://github.com/Alphoenixx",
       "https://scholar.google.com/citations?user=YH6IkSEAAAAJ",
       "https://orcid.org/0009-0001-3011-563X"
     ]
   }
   </script>
-  <title>Ankan Sadhu</title>
+  <title>Ankan Sadhu — Research Homepage</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="site-header">
-    <h1>Ankan Sadhu</h1>
-    <p class="affiliation">Undergraduate Student, Computer Science and Engineering<br>
-      Government College of Engineering and Ceramic Technology, Kolkata, India</p>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#research">Research Interests</a>
-      <a href="#landscape">Research Landscape</a>
-      <a href="#publications">Publications</a>
-      <a href="#preprints">Preprints</a>
-      <a href="#in-preparation">Manuscripts in Preparation</a>
-      <a href="#other-interests">Other Interests</a>
-    </nav>
-  </header>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="page">
+    <header>
+      <div class="masthead">
+        <div>
+          <h1>Ankan Sadhu</h1>
+          <p>Quantum Information and Computing</p>
+        </div>
+        <svg class="cube" viewBox="0 0 244 108" role="img" aria-labelledby="cube-title">
+          <title id="cube-title">The cube graph on three-qubit basis states. Adjacent labels differ in one bit.</title>
+          <g stroke-width="1.5" fill="none">
+            <path stroke="#85beef" d="M106 13H194V65H106Z"/>
+            <path stroke="#b4d9ff" d="M50 43L106 13M138 43L194 13M50 95L106 65M138 95L194 65"/>
+            <path stroke="#eef8ff" d="M50 43H138V95H50Z"/>
+          </g>
+          <g fill="currentColor" stroke="#124684" stroke-width="1">
+            <circle cx="50" cy="43" r="4"/><circle cx="138" cy="43" r="4"/>
+            <circle cx="50" cy="95" r="4"/><circle cx="138" cy="95" r="4"/>
+            <circle cx="106" cy="13" r="4"/><circle cx="194" cy="13" r="4"/>
+            <circle cx="106" cy="65" r="4"/><circle cx="194" cy="65" r="4"/>
+          </g>
+          <g fill="currentColor">
+            <text x="41" y="48" text-anchor="end">|000⟩</text>
+            <text x="147" y="52">|001⟩</text>
+            <text x="41" y="100" text-anchor="end">|010⟩</text>
+            <text x="151" y="103">|011⟩</text>
+            <text x="93" y="15" text-anchor="end">|100⟩</text>
+            <text x="203" y="18">|101⟩</text>
+            <text x="97" y="64" text-anchor="end">|110⟩</text>
+            <text x="203" y="70">|111⟩</text>
+          </g>
+        </svg>
+      </div>
+      <div class="toolbar">
+        <div class="emails">
+          <a href="mailto:ankan-sadhu-br24-3003@gcect.ac.in"><span class="icon mail"></span>ankan-sadhu-br24-3003@gcect.ac.in</a>
+          <a href="mailto:asadhu.cs@gmail.com" aria-label="Alternate email, asadhu.cs@gmail.com"><span class="icon mail"></span>asadhu.cs@gmail.com</a>
+        </div>
+        <span class="location"><span class="icon globe"></span>Kolkata, India<span id="clock"></span></span>
+      </div>
+    </header>
 
-  <main>
-    <section id="about">
-      <h2>About</h2>
-      <p>Hi, I'm Ankan Sadhu, an undergraduate student in Computer Science and Engineering at the Government College of Engineering and Ceramic Technology, Kolkata, India.</p>
-      <p>My research interests lie in theoretical computer science, particularly algorithms and complexity, and their connections with discrete mathematics and quantum information theory. Within discrete mathematics, I am especially interested in graph theory, combinatorics, and discrete geometry.</p>
-      <p>I enjoy combining mathematical reasoning with algorithmic techniques, exhaustive search, and computer-assisted methods, exploring their applications in mathematics and physics to investigate conjectures, uncover structural patterns, and establish new results.</p>
-      <p>I am also curious about the potential of large language models in proof discovery, particularly how collaborative reasoning with LLMs can help explore open problems, investigate candidate solutions, and develop mathematical arguments.</p>
-      <p class="about-links"><strong>Academic profiles:</strong> <a href="https://scholar.google.com/citations?user=YH6IkSEAAAAJ" target="_blank" rel="noopener">Google Scholar</a> &middot; <a href="https://orcid.org/0009-0001-3011-563X" target="_blank" rel="noopener">ORCID</a><br>
-        <strong>Email:</strong> <a href="mailto:ankan-sadhu-br24-3003@gcect.ac.in">ankan-sadhu-br24-3003@gcect.ac.in</a></p>
-    </section>
+    <div class="columns">
+      <aside>
+        <nav class="box" aria-labelledby="menu">
+          <h2 id="menu">Site Menu</h2>
+          <a href="#top"><span class="icon house"></span>Home</a>
+          <a href="#research"><span class="icon lens"></span>Research Interests</a>
+          <a href="#landscape"><span class="icon network"></span>Research Map</a>
+          <a href="#publications"><span class="icon book"></span>Publications</a>
+          <a href="#preprints"><span class="icon pages"></span>Preprints</a>
+          <a href="#in-preparation"><span class="icon folder"></span>In Preparation</a>
+          <a href="#other-interests"><span class="icon note"></span>Other Interests</a>
+        </nav>
+        <div class="box profiles">
+          <h2>My Links</h2>
+          <a href="https://scholar.google.com/citations?user=YH6IkSEAAAAJ"><span class="icon cap"></span>Google Scholar</a>
+          <a href="https://orcid.org/0009-0001-3011-563X"><span class="icon orcid"></span>ORCID</a>
+          <a href="https://github.com/Alphoenixx"><span class="icon github"></span>GitHub</a>
+        </div>
+      </aside>
 
-    <section id="education">
-      <h2>Education</h2>
-      <p><strong>B.Tech. in Computer Science and Engineering</strong><br>
-        Government College of Engineering and Ceramic Technology, Kolkata, India<br>
-        August 2024 &ndash; August 2028</p>
-    </section>
+      <main>
+        <section id="about">
+          <h2>Welcome to my homepage!</h2>
+          <p id="education">Hi, I’m <strong>Ankan Sadhu</strong>, an undergraduate in Computer Science and Engineering at the Government College of Engineering and Ceramic Technology in Kolkata, India <span class="dates">(2024–2028)</span>.</p>
+          <p>I like problems I can work through one equation at a time. I often use a computer to check small cases, then try to prove the pattern I see.</p>
+        </section>
 
-    <section id="research">
-      <h2>Research Interests</h2>
-      <p>Algorithms and optimization; computational complexity; discrete mathematics (graph theory, combinatorics, and discrete geometry); quantum information theory; LLM-assisted mathematical discovery.</p>
-    </section>
+        <section id="research">
+          <h2>Research Interests</h2>
+          <dl>
+            <dt>Quantum information and quantum computing</dt>
+            <dd>I’m interested in how quantum systems store, process, and transmit information. I also study when quantum algorithms can outperform classical ones.</dd>
+            <dt>Discrete mathematics</dt>
+            <dd>My interests include algebraic and computational combinatorics, graph theory, discrete geometry, and finite geometry.</dd>
+            <dt>Post-quantum cryptography</dt>
+            <dd>I’m currently learning about cryptographic methods designed to withstand attacks by quantum computers.</dd>
+          </dl>
+        </section>
 
-    <section id="landscape">
-      <h2>Research Landscape</h2>
-      <figure class="research-map">
-        <img src="assets/research-landscape.svg" alt="Research landscape connecting graph theory and combinatorics, discrete geometry, computational complexity, and quantum information theory through algorithms and optimization." loading="lazy">
-      </figure>
-    </section>
+        <section id="landscape">
+          <h2>Research Landscape</h2>
+          <figure class="research-map" aria-label="Quantum graph theory connects quantum computing and discrete mathematics. Coding theory connects discrete mathematics and combinatorial designs to post-quantum cryptography.">
+            <div class="map-field">
+              <canvas class="map-drawing" aria-hidden="true"></canvas>
+              <div class="map-hub main-hub" data-node="quantum">Quantum Information<br>and Computing</div>
+              <div class="map-topic upper" data-node="circuits">
+                <span>Quantum circuits</span>
+              </div>
+              <div class="map-topic upper" data-node="algorithms">
+                <span>Quantum algorithms</span>
+              </div>
+              <div class="map-topic upper" data-node="complexity">
+                <span>Quantum complexity</span>
+              </div>
+              <div class="map-bridge" data-node="bridge">Quantum graph theory</div>
+              <div class="map-topic" data-node="graphs">
+                <span>Graph theory</span>
+              </div>
+              <div class="map-topic" data-node="learning">
+                <span>Post-quantum cryptography</span>
+              </div>
+              <div class="map-hub math-hub" data-node="math">Discrete Mathematics</div>
+              <div class="map-bridge" data-node="extremal">Extremal combinatorics</div>
+              <div class="map-bridge" data-node="codes">Coding theory</div>
+              <div class="map-topic lower" data-node="geometry">
+                <span>Discrete geometry</span>
+              </div>
+              <div class="map-topic lower" data-node="combinatorics">
+                <span>Algebraic &amp; computational combinatorics</span>
+              </div>
+              <div class="map-topic lower" data-node="finite">
+                <span>Finite geometry &amp; combinatorial designs</span>
+              </div>
+            </div>
+          </figure>
+        </section>
 
-    <section id="publications">
-      <h2>Publications</h2>
-      <ol class="papers">
-        <li class="paper">
-          <a class="paper-title" href="https://doi.org/10.1016/j.disc.2026.115552" target="_blank" rel="noopener">A Congruence Obstruction to Roman's Bound for Zarankiewicz Numbers</a>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Shows that Roman's upper bound for Zarankiewicz numbers is not attained across broad parameter ranges just below the design threshold, using congruence obstructions.</p>
-          <p class="publication-details"><em>Discrete Mathematics</em>, 350(4), 115552 (2027).</p>
-          <p class="paper-links"><a href="https://doi.org/10.1016/j.disc.2026.115552" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://arxiv.org/abs/2608.07607v2" target="_blank" rel="noopener">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2608.07607v2" target="_blank" rel="noopener">PDF</a></p>
-        </li>
-      </ol>
-    </section>
+        <section id="publications">
+          <h2>Publications</h2>
+          <ol class="papers">
+            <li class="paper">
+              <a class="paper-title" href="https://doi.org/10.1016/j.disc.2026.115552">A Congruence Obstruction to Roman's Bound for Zarankiewicz Numbers</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="publication-details"><em>Discrete Mathematics</em>, 350(4), 115552 (2027).</p>
+              <p class="description">Shows that Roman's upper bound for Zarankiewicz numbers is not attained across broad parameter ranges just below the design threshold, using congruence obstructions.</p>
+              <p class="paper-links"><a href="https://doi.org/10.1016/j.disc.2026.115552">DOI</a> <a href="https://arxiv.org/abs/2608.07607v2">arXiv</a> <a href="https://arxiv.org/pdf/2608.07607v2">PDF</a></p>
+            </li>
 
-    <section id="preprints">
-      <h2>Preprints</h2>
-      <ol class="papers">
-        <li class="paper">
-          <a class="paper-title" href="https://arxiv.org/abs/2611.21416v2" target="_blank" rel="noopener">Polynomial Bounds for Quasiplanar Graphs</a>
-          <p class="authors">Aleksa Milojevi&#263;, Patryk Morawski, J&aacute;nos Pach, <strong>Ankan Sadhu</strong>, Benny Sudakov, G&aacute;bor Tardos, Istv&aacute;n Tomon, Ji Zeng</p>
-          <p class="description">Establishes an O(k<sup>2</sup>n) upper bound for k-quasiplanar graphs and constructs examples with &Omega;(k<sup>8/7</sup>n) edges.</p>
-          <p class="publication-details">November 2026</p>
-          <p class="paper-links"><a href="https://arxiv.org/abs/2611.21416v2" target="_blank" rel="noopener">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2611.21416v2" target="_blank" rel="noopener">PDF</a></p>
-        </li>
+            <li class="paper" id="projective-planes">
+              <span class="paper-title">Near-Extremal Zarankiewicz Configurations and Projective Planes</span>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="publication-details">To appear in <em>Journal of Combinatorial Designs</em>.</p>
+              <p class="description">Uses transversal designs to sharpen upper bounds on Zarankiewicz numbers when no projective plane of the corresponding order exists.</p>
+              <p class="paper-links">DOI 10.1002/jcd.70054</p>
+            </li>
+          </ol>
+        </section>
 
-        <li class="paper">
-          <a class="paper-title" href="https://arxiv.org/abs/2610.02295" target="_blank" rel="noopener">Beyond Liu's 0.382709 Threshold for the Union-Closed Sets Conjecture</a>
-          <p class="authors">Simone Costa, <strong>Ankan Sadhu</strong></p>
-          <p class="description">Combines probability-measure protocols within Liu's framework to establish a universal lower bound of 0.3828852549667978 for the union-closed sets conjecture.</p>
-          <p class="publication-details">October 2026</p>
-          <p class="paper-links"><a href="https://arxiv.org/abs/2610.02295" target="_blank" rel="noopener">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2610.02295" target="_blank" rel="noopener">PDF</a> &middot; <a href="https://doi.org/10.5281/zenodo.22727713" target="_blank" rel="noopener">Zenodo supplement</a></p>
-        </li>
+        <section id="preprints">
+          <div class="preprint-index">
+            <h2>Preprints</h2>
+            <p><a href="#quantum">Quantum</a> &nbsp;|&nbsp; <a href="#discrete">Discrete</a></p>
+          </div>
 
-        <li class="paper">
-          <a class="paper-title" href="https://arxiv.org/abs/2609.01682v3" target="_blank" rel="noopener">A Proof of Albertson's Conjecture</a>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Proves that every graph of chromatic number at least r has crossing number at least that of the complete graph K<sub>r</sub>, for every r.</p>
-          <p class="publication-details">August 2026</p>
-          <p class="paper-links"><a href="https://arxiv.org/abs/2609.01682v3" target="_blank" rel="noopener">arXiv</a> &middot; <a href="https://arxiv.org/pdf/2609.01682v3" target="_blank" rel="noopener">PDF</a></p>
-        </li>
+          <h3 id="quantum">Quantum Information and Computing</h3>
+          <ol class="papers" aria-labelledby="quantum">
+            <li class="paper" id="qubit-gates">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/The-Lattice-of-Closed-Qubit-Gate-Families-December-27-2026">The Lattice of Closed Qubit Gate Families</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Classifies closed families of qubit gates when auxiliary qubits are restored exactly or with vanishing error. In either case, every universal gate set contains a universal subset of at most three gates.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/The-Lattice-of-Closed-Qubit-Gate-Families-December-27-2026/paper.pdf">PDF</a></p>
+            </li>
 
-        <li class="paper">
-          <a class="paper-title" href="https://doi.org/10.13140/RG.2.2.24535.84645" target="_blank" rel="noopener">The Rectilinear Crossing Numbers of K<sub>28</sub> and K<sub>29</sub></a>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Investigates the rectilinear crossing numbers of the complete graphs K<sub>28</sub> and K<sub>29</sub>.</p>
-          <p class="publication-details">November 2026</p>
-          <p class="paper-links"><a href="https://doi.org/10.13140/RG.2.2.24535.84645" target="_blank" rel="noopener">DOI</a></p>
-        </li>
+            <li class="paper" id="fourier-transform">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/An-Efficient-Quantum-Fourier-Transform-over-Finite-General-Linear-Groups-December-25-2026">An Efficient Quantum Fourier Transform over Finite General Linear Groups</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Constructs quantum Fourier transform circuits over GL<sub>n</sub>(𝔽<sub>q</sub>) of size polynomial in n, log q and log(1/ε). The circuits remain efficient even for exponentially small error ε.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/An-Efficient-Quantum-Fourier-Transform-over-Finite-General-Linear-Groups-December-25-2026/paper.pdf">PDF</a></p>
+            </li>
 
-        <li class="paper">
-          <a class="paper-title" href="https://doi.org/10.13140/RG.2.2.30591.44965" target="_blank" rel="noopener">The Crossing Number of K<sub>m,n</sub> with One Edge Deleted</a>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Studies the crossing number of complete bipartite graphs after deleting a single edge.</p>
-          <p class="publication-details">October 2026</p>
-          <p class="paper-links"><a href="https://doi.org/10.13140/RG.2.2.30591.44965" target="_blank" rel="noopener">DOI</a> &middot; <a href="https://www.researchgate.net/publication/415807828_The_crossing_number_of_K_with_one_edge_deleted" target="_blank" rel="noopener">ResearchGate</a></p>
-        </li>
-        <li class="paper">
-          <a class="paper-title" href="https://arxiv.org/abs/2608.01606v3" target="_blank" rel="noopener">Optimal Hexary Packing Arrays</a>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Determines the exact maximum number of rows in hexary packing arrays for every number of columns, closing the hexary packing-array problem.</p>
-          <p class="publication-details">July 2026</p>
-          <p class="paper-links"><a href="https://arxiv.org/abs/2608.01606v3" target="_blank" rel="noopener">arXiv</a></p>
-        </li>
-        
-        <li class="paper">
-          <a class="paper-title" href="https://doi.org/10.13140/RG.2.2.30853.59364" target="_blank" rel="noopener">Crossing Numbers of Complete Graphs with a Matching or a Hamiltonian Cycle Removed</a>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Establishes exact crossing-number formulas for complete graphs after deleting a matching or a Hamiltonian cycle, settling conjectures of Mohar and Felsner and Guy and Hill's 1973 conjecture.</p>
-          <p class="publication-details">December 2026</p>
-          <p class="paper-links">
-          <a href="https://doi.org/10.13140/RG.2.2.30853.59364" target="_blank" rel="noopener">DOI</a>
-          </p>
-        </li>
+            <li class="paper">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/Quantum-Unique-Games-and-Optimal-Hardness-of-Locally-Commuting-MaxCut-December-26-2026">Quantum Unique Games and Optimal Hardness of Locally Commuting MaxCut</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Shows that both quantum Unique Games gap problems are undecidable. It follows that no algorithm can beat the Goemans–Williamson approximation ratio for locally commuting MaxCut.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/Quantum-Unique-Games-and-Optimal-Hardness-of-Locally-Commuting-MaxCut-December-26-2026/paper.pdf">PDF</a></p>
+            </li>
 
-      </ol>
-    </section>
+            <li class="paper" id="entangled-provers">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/Communication-Optimal-MIP-Star-Equals-RE-December-27-2026">Communication-Optimal MIP<sup>*</sup> = RE</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Gives one-round proofs for every recursively enumerable language using two entangled provers and a constant gap. With constant-length questions, logarithmic answer length is optimal.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/Communication-Optimal-MIP-Star-Equals-RE-December-27-2026/paper.pdf">PDF</a></p>
+            </li>
 
-    <section id="in-preparation">
-      <h2>Manuscripts in Preparation</h2>
-      <ol class="papers">
-        <li class="paper">
-          <span class="paper-title">The Injective Norm of Complex Gaussian Tensors</span>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Determines exact asymptotic constants for the injective norms of complex Gaussian tensors, with applications to geometric entanglement and random quantum channels.</p>
-        </li>
-        <li class="paper">
-          <span class="paper-title">Near-Extremal Zarankiewicz Configurations and Projective Planes</span>
-          <p class="authors"><strong>Ankan Sadhu</strong></p>
-          <p class="description">Establishes structural stability results for near-extremal Zarankiewicz configurations and improves extremal bounds through connections with finite projective planes.</p>
-        </li>
-      </ol>
-    </section>
+            <li class="paper" id="quantum-coloring">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/The-Quantum-Hell-Nesetril-Dichotomy-December-24-2026">The Quantum Hell–Nešetřil Dichotomy</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">For a fixed target graph H, quantum H-coloring is solvable in polynomial time if H is bipartite and undecidable otherwise. Requiring measurements at adjacent vertices to commute leaves this classification unchanged.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/The-Quantum-Hell-Nesetril-Dichotomy-December-24-2026/paper.pdf">PDF</a></p>
+            </li>
+          </ol>
 
-    <section id="other-interests">
-      <h2>Other Interests</h2>
-      <p>Beyond my primary research interests, I enjoy exploring how computational problem-solving techniques can be extended to problems in physics and financial modelling. Outside academia, I enjoy playing bass guitar and football.</p>
-    </section>
+          <h3 id="discrete">Discrete Mathematics</h3>
+          <ol class="papers" aria-labelledby="discrete">
+            <li class="paper" id="quasiplanar">
+              <a class="paper-title" href="https://arxiv.org/abs/2611.21416v2">Polynomial Bounds for Quasiplanar Graphs</a>
+              <p class="authors">Aleksa Milojevi&#263;, Patryk Morawski, J&aacute;nos Pach, <strong>Ankan Sadhu</strong>, Benny Sudakov, G&aacute;bor Tardos, Istv&aacute;n Tomon, Ji Zeng</p>
+              <p class="description">Strengthens the 1996 conjecture of Pach, Shahrokhi and Szegedy with an O(k<sup>2</sup>n) edge bound for n-vertex k-quasiplanar graphs and constructs examples with &Omega;(k<sup>8/7</sup>n) edges.</p>
+              <p class="paper-links"><a href="https://arxiv.org/abs/2611.21416v2">arXiv</a> <a href="https://arxiv.org/pdf/2611.21416v2">PDF</a></p>
+            </li>
 
-  </main>
+            <li class="paper">
+              <a class="paper-title" href="https://arxiv.org/abs/2610.02295">Beyond Liu's 0.382709 Threshold for the Union-Closed Sets Conjecture</a>
+              <p class="authors">Simone Costa, <strong>Ankan Sadhu</strong></p>
+              <p class="description">Combines probability-measure protocols in Liu’s framework to raise the universal lower bound for Frankl’s 1979 union-closed sets conjecture to 0.3828852549667978.</p>
+              <p class="paper-links"><a href="https://arxiv.org/abs/2610.02295">arXiv</a> <a href="https://arxiv.org/pdf/2610.02295">PDF</a> <a href="https://doi.org/10.5281/zenodo.22727713">Zenodo supplement</a></p>
+            </li>
 
-  <footer>
-    <p>Ankan Sadhu</p>
-  </footer>
+            <li class="paper" id="young-graph">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/The-Boundary-of-the-Multidimensional-Young-Graph-December-27-2026">The Boundary of the Multidimensional Young Graph</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Identifies the Martin and minimal boundaries in every dimension. This proves a precise form of the frequency conjecture proposed by Vershik and Kerov in the 1980s and recorded in Vershik’s 2016 survey.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/The-Boundary-of-the-Multidimensional-Young-Graph-December-27-2026/paper.pdf">PDF</a></p>
+            </li>
+
+            <li class="paper" id="periodic-packing">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/Counterexample-to-the-Periodic-Packing-Conjecture-of-Zassenhaus-December-20-2026">Counterexample to the Periodic Packing Conjecture of Zassenhaus</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Disproves the general conjecture inspired by Zassenhaus’s 1961 question. In every dimension d ≥ 13, there is a convex polytope whose densest packings by translates are all nonperiodic.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/Counterexample-to-the-Periodic-Packing-Conjecture-of-Zassenhaus-December-20-2026/paper.pdf">PDF</a></p>
+            </li>
+
+            <li class="paper">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/Existence-of-Semi-Finite-Generalized-Polygons-December-20-2026">Existence of Semi-Finite Generalized Polygons</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Answers a question Tits posed in the 1960s by constructing generalized n-gons for every even n ≥ 6 with finitely many points on each line and infinitely many lines through each point.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/Existence-of-Semi-Finite-Generalized-Polygons-December-20-2026/paper.pdf">PDF</a></p>
+            </li>
+
+            <li class="paper">
+              <a class="paper-title" href="https://github.com/Alphoenixx/preprints/tree/main/preprints/A-Disproof-of-the-Strong-Translative-Plank-Conjecture-December-14-2026">A Disproof of the Strong Translative Plank Conjecture</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Refutes a conjecture of Groemer (1981) and Makai and Pach (1983). In every dimension d ≥ 3, there is a sequence of planks whose widths sum to infinity but whose translates cannot cover a ball of diameter one.</p>
+              <p class="paper-links"><a href="https://raw.githubusercontent.com/Alphoenixx/preprints/main/preprints/A-Disproof-of-the-Strong-Translative-Plank-Conjecture-December-14-2026/paper.pdf">PDF</a></p>
+            </li>
+
+            <li class="paper">
+              <a class="paper-title" href="https://arxiv.org/abs/2609.01682v3">A Proof of Albertson's Conjecture</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Proves Albertson’s 2007 conjecture that every graph of chromatic number r has crossing number at least that of the complete graph K<sub>r</sub>.</p>
+              <p class="paper-links"><a href="https://arxiv.org/abs/2609.01682v3">arXiv</a> <a href="https://arxiv.org/pdf/2609.01682v3">PDF</a></p>
+            </li>
+
+            <li class="paper">
+              <a class="paper-title" href="https://arxiv.org/abs/2612.25517">Crossing Numbers of Complete Graphs with a Matching or a Hamiltonian Cycle Removed</a>
+              <p class="authors"><strong>Ankan Sadhu</strong></p>
+              <p class="description">Determines the crossing number after deleting a matching from a complete graph, as conjectured by Mohar (2020) and Felsner (2026), or a Hamiltonian cycle, as conjectured by Guy and Hill (1973).</p>
+              <p class="paper-links"><a href="https://arxiv.org/abs/2612.25517">arXiv</a> <a href="https://arxiv.org/pdf/2612.25517">PDF</a> <a href="https://doi.org/10.13140/RG.2.2.30853.59364">ResearchGate</a></p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="in-preparation">
+          <h2>Manuscripts in Preparation</h2>
+          <ol class="papers">
+            <li class="paper">
+              <span class="paper-title">A Doubly Exponential Lower Bound for Semi-Algebraic Triangulation</span>
+              <p class="authors">Saugata Basu, <strong>Ankan Sadhu</strong></p>
+              <p class="description">Rules out a singly exponential algorithm for explicitly triangulating compact semi-algebraic sets. Even the minimum number of vertices can grow doubly exponentially with the ambient dimension.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="other-interests">
+          <h2>Other Interests</h2>
+          <p>I play bass guitar and love old-school music with a good groove. I’m addicted to football, and nothing brings out my competitive side more.</p>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <span>Maintained by AI</span>
+      <a href="#top"><span class="icon up"></span>Back to top</a>
+    </footer>
+  </div>
+
+  <script>
+    const clock = document.querySelector('#clock');
+    const localTime = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit'
+    });
+    function showTime() {
+      clock.textContent = localTime.format(new Date()) + ' IST';
+    }
+    showTime();
+    setInterval(showTime, 10000);
+
+    const links = [...document.querySelectorAll('nav a')];
+    const sections = links.map(link => document.querySelector(link.hash));
+    let selectedLink;
+    function showSection() {
+      const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+      const target = sections.find(section => '#' + section.id === location.hash);
+      const current = atEnd
+        ? (target && target.getBoundingClientRect().top >= 0 ? target : sections.at(-1))
+        : sections.filter(section => section.getBoundingClientRect().top <= 36).pop() || sections[0];
+      const nextLink = links[sections.indexOf(current)];
+      if (selectedLink === nextLink) return;
+      if (selectedLink) selectedLink.removeAttribute('aria-current');
+      nextLink.setAttribute('aria-current', 'location');
+      selectedLink = nextLink;
+    }
+    showSection();
+    window.addEventListener('scroll', showSection, {passive: true});
+    window.addEventListener('hashchange', showSection);
+    window.addEventListener('resize', showSection);
+  </script>
+
+  <script>
+    // Static research map. The labels are HTML and the canvas follows their layout.
+    (() => {
+      const field = document.querySelector('.map-field');
+      const canvas = field.querySelector('canvas');
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      const nodes = new Map();
+      for (const item of field.querySelectorAll('[data-node]')) {
+        const marker = item.classList.contains('map-topic') ? document.createElement('span') : item;
+        if (marker !== item) {
+          marker.className = 'map-symbol';
+          marker.setAttribute('aria-hidden', 'true');
+          item.prepend(marker);
+        }
+        nodes.set(item.dataset.node, {item, marker});
+      }
+      const edges = [
+        ['circuits', 'quantum'], ['algorithms', 'quantum'], ['complexity', 'quantum'],
+        ['quantum', 'bridge'], ['quantum', 'learning'], ['bridge', 'graphs'],
+        ['bridge', 'math'], ['graphs', 'extremal'], ['extremal', 'math'],
+        ['math', 'codes'], ['codes', 'learning'], ['finite', 'codes'],
+        ['math', 'geometry'], ['math', 'combinatorics'], ['math', 'finite']
+      ];
+
+      const ink = '#12478e';
+      const blue = '#2072ce';
+      const ice = '#c4e5ff';
+      function line(...points) {
+        ctx.beginPath();
+        for (const [x, y] of points) ctx.lineTo(x, y);
+        ctx.stroke();
+      }
+      function circle(x, y, r, fill) {
+        ctx.beginPath();
+        ctx.arc(x, y, r, 0, 2 * Math.PI);
+        if (fill) {
+          ctx.fillStyle = fill;
+          ctx.fill();
+        }
+        ctx.stroke();
+      }
+      function dot([x, y]) {
+        circle(x, y, 2.35, '#3e98ed');
+      }
+      function box(x, y, w, h, fill) {
+        ctx.fillStyle = fill;
+        ctx.fillRect(x, y, w, h);
+        ctx.strokeRect(x, y, w, h);
+      }
+
+      // Each drawing uses a 48 x 48 coordinate system with its origin at the center.
+      const drawings = {
+        circuits() {
+          line([-16, -7], [16, -7]);
+          line([-16, 7], [16, 7]);
+          box(-12, -12, 11, 11, blue);
+          ctx.strokeStyle = 'white';
+          line([-9, -9], [-9, -4]);
+          line([-4, -9], [-4, -4]);
+          line([-9, -6.5], [-4, -6.5]);
+          ctx.strokeStyle = ink;
+          circle(8, 7, 5, 'white');
+          line([8, -7], [8, 12]);
+          line([3, 7], [13, 7]);
+          dot([8, -7]);
+        },
+        algorithms() {
+          // Powers of an eighth root of unity.
+          ctx.lineWidth = 1;
+          ctx.strokeStyle = '#639bce';
+          line([-17, 0], [17, 0]);
+          line([0, -17], [0, 17]);
+          ctx.strokeStyle = ink;
+          circle(0, 0, 13);
+          for (let k = 0; k < 8; k++) {
+            const t = k * Math.PI / 4;
+            circle(13 * Math.cos(t), 13 * Math.sin(t), 1.9, k === 7 ? ink : ice);
+          }
+          ctx.lineWidth = 1.8;
+          line([0, 0], [9, -9]);
+          line([4, -9], [9, -9], [9, -4]);
+        },
+        complexity() {
+          // One verifier, two entangled provers.
+          line([-11, 8], [0, -10], [11, 8]);
+          ctx.strokeStyle = blue;
+          line([-11, 7], [11, 7]);
+          line([-11, 10], [11, 10]);
+          ctx.strokeStyle = ink;
+          box(-6, -15, 12, 11, 'white');
+          line([-3, -12], [0, -7], [3, -12]);
+          circle(-11, 8.5, 4, blue);
+          circle(11, 8.5, 4, blue);
+        },
+        graphs() {
+          const v = [[-14, -5], [0, -14], [14, -5], [9, 12], [-9, 12]];
+          line(...v, v[0]);
+          line(v[1], v[3], v[0], v[2], v[4]);
+          v.forEach(dot);
+        },
+        learning() {
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.arc(0, -5, 7, Math.PI, 2 * Math.PI);
+          ctx.lineTo(7, 0);
+          ctx.stroke();
+          line([-7, -5], [-7, 0]);
+          ctx.lineWidth = 1.5;
+          box(-11, -3, 22, 16, blue);
+          ctx.strokeStyle = 'white';
+          circle(0, 3, 1.8, 'white');
+          line([0, 4], [0, 9]);
+        },
+        geometry() {
+          const [a,b,c,d,e,f,g] = [[0,-16], [13,-9], [13,7], [0,15], [-13,7], [-13,-9], [0,-1]];
+          line(a, b, c, d, e, f, a);
+          line(f, g, b);
+          line(g, d);
+          ctx.strokeStyle = '#6c9ac8';
+          ctx.setLineDash([2, 3]);
+          line(e, [0, 0], c);
+          line(a, [0, 0]);
+        },
+        combinatorics() {
+          ctx.lineWidth = 1.2;
+          for (let row = 0; row < 4; row++) {
+            for (let col = 0; col < 4 - row; col++) {
+              box(7 * col - 12, 7 * row - 12, 7, 7, row + col === 3 ? blue : ice);
+            }
+          }
+        },
+        finite() {
+          // The six straight lines and the circular line of the Fano plane.
+          const a = [0,-16], b = [-14,8], c = [14,8];
+          const p = [0,8], q = [7,-4], r = [-7,-4];
+          ctx.lineWidth = 1.25;
+          line(a, b, c, a, p);
+          line(b, q);
+          line(c, r);
+          circle(0, 0, 8);
+          [a,b,c,p,q,r,[0,0]].forEach(dot);
+        }
+      };
+
+      function medallion(name, node) {
+        ctx.save();
+        ctx.translate(node.x, node.y);
+        ctx.scale(node.size / 48, node.size / 48);
+        const face = ctx.createLinearGradient(0, -22, 0, 22);
+        face.addColorStop(0, 'white');
+        face.addColorStop(0.52, '#f1f9ff');
+        face.addColorStop(1, '#b8d9fa');
+        ctx.strokeStyle = '#487ebd';
+        ctx.lineWidth = 1.35;
+        circle(0, 0, 22.5, face);
+        ctx.strokeStyle = 'white';
+        circle(0, 0, 20.9);
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = 1.65;
+        drawings[name]();
+        ctx.restore();
+      }
+
+      function draw() {
+        const bounds = field.getBoundingClientRect();
+        if (!bounds.width || !bounds.height) return;
+        const scale = window.devicePixelRatio || 1;
+        canvas.width = Math.round(bounds.width * scale);
+        canvas.height = Math.round(bounds.height * scale);
+        ctx.scale(scale, scale);
+        ctx.lineJoin = ctx.lineCap = 'round';
+        for (const node of nodes.values()) {
+          const rect = node.marker.getBoundingClientRect();
+          node.x = rect.left - bounds.left + rect.width / 2;
+          node.y = rect.top - bounds.top + rect.height / 2;
+          node.size = rect.width;
+        }
+        ctx.strokeStyle = '#779fc9';
+        ctx.lineWidth = 1.65;
+        for (const [from, to] of edges) {
+          const a = nodes.get(from), b = nodes.get(to);
+          ctx.setLineDash(to === 'learning' ? [4, 5] : []);
+          // Stop the lower branch below the cryptography label.
+          const endY = from === 'codes' && to === 'learning'
+            ? b.item.getBoundingClientRect().bottom - bounds.top + 4 : b.y;
+          line([a.x, a.y], [b.x, endY]);
+        }
+        ctx.setLineDash([]);
+        for (const [name, node] of nodes) {
+          if (drawings[name]) medallion(name, node);
+        }
+      }
+
+      if ('ResizeObserver' in window) new ResizeObserver(draw).observe(field);
+      window.addEventListener('resize', draw);
+      draw();
+    })();
+  </script>
 </body>
 </html>
